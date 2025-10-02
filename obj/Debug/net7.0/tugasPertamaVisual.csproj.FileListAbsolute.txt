@@ -1,0 +1,15 @@
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/bin/Debug/net7.0/tugasPertamaVisual
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/bin/Debug/net7.0/tugasPertamaVisual.deps.json
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/bin/Debug/net7.0/tugasPertamaVisual.runtimeconfig.json
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/bin/Debug/net7.0/tugasPertamaVisual.dll
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/bin/Debug/net7.0/tugasPertamaVisual.pdb
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.csproj.AssemblyReference.cache
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.AssemblyInfoInputs.cache
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.AssemblyInfo.cs
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.csproj.CoreCompileInputs.cache
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.dll
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/refint/tugasPertamaVisual.dll
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.pdb
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/tugasPertamaVisual.genruntimeconfig.cache
+/Users/zakkimusthofa/Projects/tugasPertamaVisual/tugasPertamaVisual/obj/Debug/net7.0/ref/tugasPertamaVisual.dll
