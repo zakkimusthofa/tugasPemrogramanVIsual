@@ -24,24 +24,26 @@ class Program
         Console.WriteLine($"Saya memiliki hobi {hobi}");
         Console.WriteLine();
 
-        // Input Dua Bilangan
+        // Input Dua Bilangan pertama yang akan di operasikan
         Console.Write("Masukkan bilangan pertama: ");
-        int a = Convert.ToInt32(Console.ReadLine());
+        int bilPertama = Convert.ToInt32(Console.ReadLine());
 
+        // Input Dua Bilangan kedua yang akan di operasikan
         Console.Write("Masukkan bilangan kedua: ");
-        int b = Convert.ToInt32(Console.ReadLine());
+        int bilKedua = Convert.ToInt32(Console.ReadLine());
 
-        // Pastikan hasil tidak minus → ambil nilai absolut
-        int tambah = a + b;
-        int kurang = Math.Abs(a - b);
-        int kali = a * b;
-        double bagi = (b != 0) ? Math.Abs((double)a / b) : 0; // Hindari pembagian nol
-        int mod = (b != 0) ? Math.Abs(a % b) : 0;
+        // Math Abs untuk memastikan nilai tidak pernah minus
+        int tambah = bilPertama + bilKedua;
+        int kurang = Math.Abs(bilPertama - bilKedua);
+        int kali = bilPertama * bilKedua;
+        double bagi = (bilKedua != 0) ? Math.Abs((double)bilPertama / bilKedua) : 0; // Hindari pembagian nol
+        
+        int mod = (bilKedua != 0) ? Math.Abs(bilPertama % bilKedua) : 0;
 
         // Output Hasil Operasi
         Console.WriteLine();
         Console.WriteLine($"Hasil penjumlahan: {tambah}");
-        Console.WriteLine($"Hasil pengurangan (tidak minus): {kurang}");
+        Console.WriteLine($"Hasil pengurangan : {kurang}");
         Console.WriteLine($"Hasil perkalian: {kali}");
         Console.WriteLine($"Hasil pembagian: {bagi}");
         Console.WriteLine($"Hasil modulus: {mod}");
